@@ -1,1 +1,134 @@
-<!DOCTYPE html>\n<html>\n<head>\n    <title>Marketplace</title>\n    <link rel='stylesheet' href='styles.css'>\n</head>\n<body>\n    <h1>Welcome to the Marketplace</h1>\n    <div id='products'>\n        <div class='product'>\n            <h2>Product 1</h2>\n            <p>Sample description, Price: 0</p>\n            <button class='add-to-cart'>Add to Cart</button>\n        </div>\n        <div class='product'>\n            <h2>Product 2</h2>\n            <p>Sample description, Price: 0</p>\n            <button class='add-to-cart'>Add to Cart</button>\n        </div>\n    </div>\n</body>\n</html>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roshka Marketplace | România</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #005eb8; /* eMag Blue */
+            --accent: #ff4b2b;
+            --bg: #f4f7f9;
+            --text: #333;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--bg); color: var(--text); }
+
+        /* Header */
+        header { background: var(--white); padding: 1rem 5%; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--primary); letter-spacing: -1px; }
+        .search-bar { flex: 1; margin: 0 2rem; max-width: 600px; position: relative; }
+        .search-bar input { width: 100%; padding: 0.8rem 1.5rem; border: 1px solid #ddd; border-radius: 25px; outline: none; font-size: 1rem; }
+        .nav-icons { display: flex; gap: 1.5rem; }
+        .icon { cursor: pointer; font-size: 1.2rem; }
+
+        /* Hero */
+        .hero { background: linear-gradient(135deg, #005eb8, #0088ff); color: white; padding: 4rem 5%; text-align: center; border-radius: 0 0 50px 50px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; }
+
+        /* Product Grid */
+        .container { padding: 4rem 5%; }
+        .section-title { margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+
+        /* Card */
+        .card { background: var(--white); border-radius: 20px; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; border: 1px solid #eee; position: relative; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .card-img { height: 200px; background: #eee; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; color: #999; }
+        .card-body { padding: 1.5rem; }
+        .card-title { font-weight: 600; margin-bottom: 0.5rem; height: 3rem; overflow: hidden; }
+        .card-price { color: var(--accent); font-size: 1.4rem; font-weight: 700; margin-bottom: 1rem; }
+        .btn-add { width: 100%; padding: 0.8rem; background: var(--primary); color: white; border: none; border-radius: 12px; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+        .btn-add:hover { background: #004a91; }
+
+        /* Badge */
+        .badge { position: absolute; top: 1rem; right: 1rem; background: #4caf50; color: white; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+
+        footer { text-align: center; padding: 4rem; color: #888; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">ROSHKA</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Caută produse...">
+        </div>
+        <div class="nav-icons">
+            <div class="icon">👤</div>
+            <div class="icon">🛒</div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h1>Bun venit în viitorul comerțului</h1>
+        <p>Marketplace-ul tău preferat pentru tot ce ai nevoie.</p>
+    </div>
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Produse Recomandate</h2>
+            <a href="#" style="color: var(--primary); text-decoration: none;">Vezi toate →</a>
+        </div>
+        
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="card">
+                <div class="badge">Nou</div>
+                <div class="card-img">Imagine Produs 1</div>
+                <div class="card-body">
+                    <div class="card-title">Smartphone Ultra X - 256GB, Cosmic Blue</div>
+                    <div class="card-price">2.499,00 RON</div>
+                    <button class="btn-add">Adaugă în coș</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <div class="card-img">Imagine Produs 2</div>
+                <div class="card-body">
+                    <div class="card-title">Căști Wireless Pro Sound - Active Noise Cancelling</div>
+                    <div class="card-price">899,00 RON</div>
+                    <button class="btn-add">Adaugă în coș</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <div class="badge" style="background: #f44336;">Reducere</div>
+                <div class="card-img">Imagine Produs 3</div>
+                <div class="card-body">
+                    <div class="card-title">Laptop Workstation Z1 - 32GB RAM, 1TB SSD</div>
+                    <div class="card-price">5.299,00 RON</div>
+                    <button class="btn-add">Adaugă în coș</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="card">
+                <div class="card-img">Imagine Produs 4</div>
+                <div class="card-body">
+                    <div class="card-title">Monitor Gaming 144Hz - 27 inch, 4K</div>
+                    <div class="card-price">1.599,00 RON</div>
+                    <button class="btn-add">Adaugă în coș</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Roshka Marketplace. Creat cu ❤️ de Antigravity AI.
+    </footer>
+
+    <script>
+        document.querySelectorAll('.btn-add').forEach(btn => {
+            btn.addEventListener('click', () => {
+                alert('Produsul a fost adăugat în coș!');
+            });
+        });
+    </script>
+</body>
+</html>
